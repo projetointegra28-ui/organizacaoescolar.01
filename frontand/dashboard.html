@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Organização Escolar</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- MENU LATERAL -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="logo">
+                <span>🎓</span>
+                <div>
+                    <h2>Organização</h2>
+                    <p>Escolar</p>
+                </div>
+            </div>
+
+            <nav class="menu">
+
+                <a href="#inicio" class="menu-item active">
+                    <span>🏠</span> Início
+                </a>
+
+                <a href="#atividades" class="menu-item">
+                    <span>📚</span> Atividades
+                </a>
+
+                <a href="#estudantes" class="menu-item">
+                    <span>👨‍🎓</span> Estudantes
+                </a>
+
+                <a href="#calendario" class="menu-item">
+                    <span>📅</span> Calendário
+                </a>
+
+                <a href="#relatorios" class="menu-item">
+                    <span>📊</span> Relatórios
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="telainicial.html" class="menu-item logout">
+                    <span>🚪</span> Sair do sistema
+                </a>
+            </div>
+
+        </aside>
+
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <main class="main-content" id="inicio">
+
+            <!-- CABEÇALHO -->
+            <header class="topbar">
+
+                <div class="welcome">
+                    <button class="menu-toggle" id="menuToggle"
+                            aria-label="Abrir menu">☰</button>
+
+                    <div>
+                        <h1>Dashboard</h1>
+                        <p>Bem-vindo ao painel de organização escolar!</p>
+                    </div>
+                </div>
+
+                <div class="user-profile">
+                    <div class="avatar">👤</div>
+                    <div>
+                        <strong>Administrador</strong>
+                        <small>Gestão escolar</small>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <!-- RESUMO -->
+            <section class="section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Visão geral</h2>
+                        <p>Acompanhe os principais dados escolares.</p>
+                    </div>
+                </div>
+
+                <div class="cards">
+
+                    <article class="stat-card blue">
+                        <div class="stat-icon">📚</div>
+                        <div>
+                            <p>Total de atividades</p>
+                            <h3 id="totalAtividades">24</h3>
+                            <small>Atividades cadastradas</small>
+                        </div>
+                    </article>
+
+                    <article class="stat-card green">
+                        <div class="stat-icon">✅</div>
+                        <div>
+                            <p>Concluídas</p>
+                            <h3 id="atividadesConcluidas">16</h3>
+                            <small>Atividades finalizadas</small>
+                        </div>
+                    </article>
+
+                    <article class="stat-card orange">
+                        <div class="stat-icon">⏳</div>
+                        <div>
+                            <p>Pendentes</p>
+                            <h3 id="atividadesPendentes">8</h3>
+                            <small>Precisam de atenção</small>
+                        </div>
+                    </article>
+
+                    <article class="stat-card purple">
+                        <div class="stat-icon">👨‍🎓</div>
+                        <div>
+                            <p>Estudantes</p>
+                            <h3 id="totalEstudantes">120</h3>
+                            <small>Estudantes cadastrados</small>
+                        </div>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- PROGRESSO E ATIVIDADES -->
+            <section class="content-grid">
+
+                <article class="panel progress-panel">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Progresso escolar</h2>
+                            <p>Acompanhamento geral das atividades.</p>
+                        </div>
+                        <span class="tag">Geral</span>
+                    </div>
+
+                    <div class="progress-circle">
+                        <div class="circle">
+                            <div>
+                                <strong id="percentual">67%</strong>
+                                <small>Concluído</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="progress-legend">
+                        <p><span class="dot completed"></span> Concluídas</p>
+                        <p><span class="dot pending"></span> Pendentes</p>
+                    </div>
+
+                </article>
+
+
+                <article class="panel activities-panel" id="atividades">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Atividades recentes</h2>
+                            <p>Acompanhe as tarefas escolares.</p>
+                        </div>
+                    </div>
+
+                    <div class="activity-list" id="activityList">
+
+                        <div class="activity">
+                            <div class="activity-icon">📖</div>
+                            <div class="activity-info">
+                                <strong>Atividade de Português</strong>
+                                <small>Produção textual</small>
+                            </div>
+                            <span class="status done">Concluída</span>
+                        </div>
+
+                        <div class="activity">
+                            <div class="activity-icon">🔢</div>
+                            <div class="activity-info">
+                                <strong>Atividade de Matemática</strong>
+                                <small>Exercícios de álgebra</small>
+                            </div>
+                            <span class="status waiting">Pendente</span>
+                        </div>
+
+                        <div class="activity">
+                            <div class="activity-icon">🌎</div>
+                            <div class="activity-info">
+                                <strong>Atividade de Geografia</strong>
+                                <small>Pesquisa sobre o Brasil</small>
+                            </div>
+                            <span class="status done">Concluída</span>
+                        </div>
+
+                        <div class="activity">
+                            <div class="activity-icon">🧪</div>
+                            <div class="activity-info">
+                                <strong>Atividade de Ciências</strong>
+                                <small>Estudo dos ecossistemas</small>
+                            </div>
+                            <span class="status waiting">Pendente</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- CALENDÁRIO E RELATÓRIOS -->
+            <section class="content-grid bottom-grid">
+
+                <article class="panel calendar-panel" id="calendario">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Agenda escolar</h2>
+                            <p>Próximos compromissos.</p>
+                        </div>
+                    </div>
+
+                    <div class="agenda-item">
+                        <div class="date-box">
+                            <strong>10</strong>
+                            <small>DEZ</small>
+                        </div>
+                        <div>
+                            <strong>Entrega de atividades</strong>
+                            <small>Prazo das tarefas escolares</small>
+                        </div>
+                    </div>
+
+                    <div class="agenda-item">
+                        <div class="date-box">
+                            <strong>15</strong>
+                            <small>DEZ</small>
+                        </div>
+                        <div>
+                            <strong>Avaliação escolar</strong>
+                            <small>Período de avaliações</small>
+                        </div>
+                    </div>
+
+                    <div class="agenda-item">
+                        <div class="date-box">
+                            <strong>20</strong>
+                            <small>DEZ</small>
+                        </div>
+                        <div>
+                            <strong>Reunião pedagógica</strong>
+                            <small>Organização escolar</small>
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <article class="panel reports-panel" id="relatorios">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Relatórios</h2>
+                            <p>Resumo das informações escolares.</p>
+                        </div>
+                    </div>
+
+                    <div class="report-content">
+                        <div class="report-icon">📊</div>
+
+                        <h3>Relatório de desempenho</h3>
+
+                        <p>
+                            Consulte o andamento das atividades
+                            e acompanhe o progresso escolar.
+                        </p>
+
+                        <button id="btnRelatorio" class="report-button">
+                            Visualizar relatório
+                        </button>
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- ESTUDANTES -->
+            <section class="panel students-panel" id="estudantes">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>Área de estudantes</h2>
+                        <p>Gerenciamento e acompanhamento escolar.</p>
+                    </div>
+                </div>
+
+                <div class="student-message">
+                    <span>👨‍🎓</span>
+                    <div>
+                        <strong>Gestão de estudantes</strong>
+                        <p>
+                            Aqui você poderá acompanhar cadastros,
+                            desempenho e informações dos estudantes.
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <footer class="dashboard-footer">
+                <p>© 2026 Organização Escolar e Relatórios.</p>
+                <p>Educação mais organizada.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

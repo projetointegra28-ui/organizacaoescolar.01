@@ -1,0 +1,273 @@
+/* =====================================
+   ORGANIZAÇÃO ESCOLAR E RELATÓRIOS
+   ESTILO DE TELA COMPLETA
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --azul: #062b91;
+    --azul-escuro: #032477;
+    --azul-claro: #079cf5;
+    --ciano: #22c5ff;
+    --branco: #ffffff;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #07349f,
+        #062b91,
+        #032477
+    );
+    color: var(--branco);
+}
+
+/* TELA PRINCIPAL */
+
+.login-card {
+    width: 100%;
+    min-height: 100vh;
+    padding: 25px 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: transparent;
+    color: var(--branco);
+}
+
+/* BARRA SUPERIOR */
+
+.status-bar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 17px;
+    font-weight: bold;
+    color: white;
+}
+
+.status-icons {
+    letter-spacing: 4px;
+}
+
+/* LOGOTIPO */
+
+.brand {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.cap {
+    font-size: 65px;
+}
+
+.book {
+    margin-top: 10px;
+    font-size: 48px;
+}
+
+h1 {
+    margin-top: 20px;
+    color: white;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.08;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 12px;
+    color: var(--ciano);
+    font-size: clamp(28px, 3vw, 38px);
+    text-align: center;
+}
+
+/* LINHA DIVISÓRIA */
+
+.divider {
+    width: 85%;
+    max-width: 1100px;
+    height: 3px;
+    margin-top: 30px;
+    background: var(--ciano);
+}
+
+/* DESCRIÇÃO */
+
+.description {
+    max-width: 850px;
+    margin: 25px 15px 30px;
+    color: white;
+    font-size: 19px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* FORMULÁRIO */
+
+.login-form {
+    width: 100%;
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* CAMPOS */
+
+.input-wrap {
+    width: 100%;
+    min-height: 72px;
+    padding: 0 22px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border: 2px solid white;
+    border-radius: 45px;
+    background: rgba(255,255,255,0.04);
+}
+
+.input-icon {
+    color: white;
+    font-size: 26px;
+}
+
+.input-wrap input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 20px;
+}
+
+.input-wrap input::placeholder {
+    color: rgba(255,255,255,0.85);
+}
+
+.toggle-password {
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* BOTÃO ENTRAR */
+
+.primary-button {
+    width: 100%;
+    min-height: 78px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 45px;
+    background: linear-gradient(
+        100deg,
+        #078ef0,
+        #08a9f5
+    );
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* BOTÃO CADASTRAR */
+
+.secondary-button {
+    width: 100%;
+    min-height: 78px;
+    border: 2px solid white;
+    border-radius: 45px;
+    background: transparent;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* EFEITOS DOS BOTÕES */
+
+.primary-button:hover,
+.secondary-button:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+}
+
+/* MENSAGENS */
+
+.message {
+    min-height: 20px;
+    color: #bcecff;
+    font-size: 15px;
+    text-align: center;
+}
+
+/* RODAPÉ */
+
+.footer {
+    width: 100%;
+    margin-top: auto;
+    padding-top: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    color: white;
+    font-size: 18px;
+}
+
+.footer span {
+    width: 55px;
+    height: 2px;
+    background: white;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .login-card {
+        padding: 22px;
+    }
+
+    .brand {
+        margin-top: 35px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    .login-form {
+        max-width: 100%;
+    }
+
+    .input-wrap {
+        min-height: 65px;
+    }
+
+    .primary-button,
+    .secondary-button {
+        min-height: 68px;
+        font-size: 19px;
+    }
+
+    .footer {
+        font-size: 15px;
+    }
+
+}

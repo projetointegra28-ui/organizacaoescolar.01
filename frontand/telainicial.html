@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Organização Escolar e Relatórios</title>
+
+    <link rel="stylesheet" href="css/telainicial.css">
+</head>
+
+<body>
+
+    <main class="login-card">
+
+        <!-- BARRA SUPERIOR -->
+        <div class="status-bar">
+            <span>9:41</span>
+            <span class="status-icons">▮ ▮ ▮ ◉ ▰</span>
+        </div>
+
+        <!-- LOGOTIPO -->
+        <section class="brand">
+
+            <div class="cap">🎓</div>
+
+            <div class="book">📖</div>
+
+            <h1>Organização<br>Escolar</h1>
+
+            <h2>e Relatórios</h2>
+
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- DESCRIÇÃO -->
+        <p class="description">
+            Gerencie atividades, acompanhe seu progresso
+            e acesse relatórios com facilidade.
+        </p>
+
+        <!-- FORMULÁRIO DE LOGIN -->
+        <form class="login-form" id="loginForm">
+
+            <!-- E-MAIL -->
+            <div class="input-wrap">
+
+                <span class="input-icon">✉</span>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="E-mail"
+                    autocomplete="username"
+                    required
+                >
+
+            </div>
+
+            <!-- SENHA -->
+            <div class="input-wrap">
+
+                <span class="input-icon">🔒</span>
+
+                <input
+                    type="password"
+                    id="senha"
+                    placeholder="Senha"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <button
+                    type="button"
+                    class="toggle-password"
+                    id="togglePassword"
+                    aria-label="Mostrar senha"
+                >◉</button>
+
+            </div>
+
+            <!-- MENSAGEM -->
+            <p class="message" id="mensagem"></p>
+
+            <!-- ENTRAR -->
+            <button
+                type="submit"
+                class="primary-button"
+                id="btnEntrar"
+            >
+                ➜ Entrar
+            </button>
+
+            <!-- CADASTRAR -->
+            <button
+                type="button"
+                class="secondary-button"
+                id="btnCadastrar"
+            >
+                ♟ Cadastrar-se
+            </button>
+
+        </form>
+
+        <!-- RODAPÉ -->
+        <footer class="footer">
+            <span></span>
+            Educação mais organizada
+            <span></span>
+        </footer>
+
+    </main>
+
+    <script src="js/telainicial.js"></script>
+
+</body>
+</html>
